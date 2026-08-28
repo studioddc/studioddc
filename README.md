@@ -10,6 +10,28 @@ My Professional Value comes from connecting Technical and Visual Disciplines: I 
 
 I work primarily through WordPress, PHP, and modern Frontend practices, and through my studio, StudioDDC, with Companies, Agencies, and Digital Teams across Spain, Europe, North America, and Remote-First Environments.
 
+## Selected Work
+
+### WordPress Static Migration Toolkit
+https://github.com/studioddc/wordpress-static-migration-toolkit
+
+A Professional WordPress-to-Static Migration and Validation Toolkit covering Website Architecture, Technical SEO, Internal URLs, Assets, HTML Completeness, Redirects, Performance, and Deployment Validation.
+
+### Technical SEO WordPress Toolkit
+https://github.com/studioddc/technical-seo-wordpress-toolkit
+
+A Technical SEO Toolkit for WordPress covering Crawling, Indexation, Canonicals, Redirects, Structured Data, Sitemaps, Robots.txt, Internal Linking, Performance, and SEO Validation.
+
+### StudioDDC Web Design System
+https://github.com/studioddc/studioddc-web-design-system
+
+A Professional Web Design System demonstrating Graphic Design, Frontend Development, Typography, Responsive Layout, Accessibility, Visual Hierarchy, and Performance-Focused Development.
+
+### WP-CLI Operations Toolkit
+https://github.com/studioddc/wp-cli-operations-toolkit
+
+A Professional WP-CLI Toolkit for WordPress Automation, Metadata, Taxonomies, Media, Maintenance, Batch Operations, Multilingual Content, and Safe Administration.
+
 ## Core Expertise
 
 - Web Development
