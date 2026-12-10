@@ -12,23 +12,25 @@ I work primarily through WordPress, PHP, and modern Frontend practices, and thro
 
 ## Selected Work
 
+All toolkits live in one repository: https://github.com/studioddc/dev-toolkits
+
 ### WordPress Static Migration Toolkit
-https://github.com/studioddc/wordpress-static-migration-toolkit
+https://github.com/studioddc/dev-toolkits/tree/main/wordpress-static-migration
 
 A Professional WordPress-to-Static Migration and Validation Toolkit covering Website Architecture, Technical SEO, Internal URLs, Assets, HTML Completeness, Redirects, Performance, and Deployment Validation.
 
 ### Technical SEO WordPress Toolkit
-https://github.com/studioddc/technical-seo-wordpress-toolkit
+https://github.com/studioddc/dev-toolkits/tree/main/technical-seo-wordpress
 
 A Technical SEO Toolkit for WordPress covering Crawling, Indexation, Canonicals, Redirects, Structured Data, Sitemaps, Robots.txt, Internal Linking, Performance, and SEO Validation.
 
 ### StudioDDC Web Design System
-https://github.com/studioddc/studioddc-web-design-system
+https://github.com/studioddc/dev-toolkits/tree/main/web-design-system
 
 A Professional Web Design System demonstrating Graphic Design, Frontend Development, Typography, Responsive Layout, Accessibility, Visual Hierarchy, and Performance-Focused Development.
 
 ### WP-CLI Operations Toolkit
-https://github.com/studioddc/wp-cli-operations-toolkit
+https://github.com/studioddc/dev-toolkits/tree/main/wp-cli-operations
 
 A Professional WP-CLI Toolkit for WordPress Automation, Metadata, Taxonomies, Media, Maintenance, Batch Operations, Multilingual Content, and Safe Administration.
 
